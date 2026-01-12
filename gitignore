@@ -1,0 +1,19 @@
+# Visual Studio / .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userprefs
+*.db
+appsettings.Development.json
+/*.db
+*.log
+# Rider
+.idea/
+# Visual Studio Code
+.vscode/
+# NuGet
+*.nupkg
+# Rider
+*.sln.iml
